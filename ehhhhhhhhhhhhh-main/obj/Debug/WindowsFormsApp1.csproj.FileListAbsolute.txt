@@ -1,0 +1,102 @@
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.AddForm.resources
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.Changepass.resources
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.Coaches.resources
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.Details.resources
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.Finance.resources
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.DashForm.resources
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.Login.resources
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.OurTeam.resources
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\BADR\Source\Repos\LastTrialLL1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\BADR\Source\Repos\LastTrialLL1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\BADR\Source\Repos\LastTrialLL1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\BADR\Source\Repos\LastTrialLL1\obj\Debug\WindowsFormsApp1.exe.config
+E:\oop project\tagroba-main\bin\Debug\WindowsFormsApp1.exe.config
+E:\oop project\tagroba-main\bin\Debug\WindowsFormsApp1.exe
+E:\oop project\tagroba-main\bin\Debug\WindowsFormsApp1.pdb
+E:\oop project\tagroba-main\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+E:\oop project\tagroba-main\obj\Debug\WindowsFormsApp1.AddForm.resources
+E:\oop project\tagroba-main\obj\Debug\WindowsFormsApp1.Changepass.resources
+E:\oop project\tagroba-main\obj\Debug\WindowsFormsApp1.Coaches.resources
+E:\oop project\tagroba-main\obj\Debug\WindowsFormsApp1.Details.resources
+E:\oop project\tagroba-main\obj\Debug\WindowsFormsApp1.Finance.resources
+E:\oop project\tagroba-main\obj\Debug\WindowsFormsApp1.DashForm.resources
+E:\oop project\tagroba-main\obj\Debug\WindowsFormsApp1.Login.resources
+E:\oop project\tagroba-main\obj\Debug\WindowsFormsApp1.OurTeam.resources
+E:\oop project\tagroba-main\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+E:\oop project\tagroba-main\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+E:\oop project\tagroba-main\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+E:\oop project\tagroba-main\obj\Debug\WindowsFormsApp1.exe
+E:\oop project\tagroba-main\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\BADR\source\repos\filegood\tagroba-main\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\BADR\source\repos\filegood\tagroba-main\bin\Debug\WindowsFormsApp1.exe
+C:\Users\BADR\source\repos\filegood\tagroba-main\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\BADR\source\repos\filegood\tagroba-main\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\BADR\source\repos\filegood\tagroba-main\obj\Debug\WindowsFormsApp1.AddForm.resources
+C:\Users\BADR\source\repos\filegood\tagroba-main\obj\Debug\WindowsFormsApp1.Changepass.resources
+C:\Users\BADR\source\repos\filegood\tagroba-main\obj\Debug\WindowsFormsApp1.Coaches.resources
+C:\Users\BADR\source\repos\filegood\tagroba-main\obj\Debug\WindowsFormsApp1.Details.resources
+C:\Users\BADR\source\repos\filegood\tagroba-main\obj\Debug\WindowsFormsApp1.Finance.resources
+C:\Users\BADR\source\repos\filegood\tagroba-main\obj\Debug\WindowsFormsApp1.DashForm.resources
+C:\Users\BADR\source\repos\filegood\tagroba-main\obj\Debug\WindowsFormsApp1.Login.resources
+C:\Users\BADR\source\repos\filegood\tagroba-main\obj\Debug\WindowsFormsApp1.OurTeam.resources
+C:\Users\BADR\source\repos\filegood\tagroba-main\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\BADR\source\repos\filegood\tagroba-main\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\BADR\source\repos\filegood\tagroba-main\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\BADR\source\repos\filegood\tagroba-main\obj\Debug\WindowsFormsApp1.exe
+C:\Users\BADR\source\repos\filegood\tagroba-main\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\bin\Debug\WindowsFormsApp1.exe
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.AddForm.resources
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.Changepass.resources
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.Coaches.resources
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.Details.resources
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.Finance.resources
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.DashForm.resources
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.Login.resources
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.OurTeam.resources
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.exe
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\LOQ\Downloads\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.exe.config
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\bin\Debug\WindowsFormsApp1.exe
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.AddForm.resources
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.Changepass.resources
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.Coaches.resources
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.Details.resources
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.DashForm.resources
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.Login.resources
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.OurTeam.resources
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.exe
+C:\Users\BADR\source\repos\final-el-final\Finalllllly-main\Finalllllly-main\obj\Debug\WindowsFormsApp1.pdb
+E:\Gym system\ehhhhhhhhhhhhh-main\bin\Debug\WindowsFormsApp1.exe.config
+E:\Gym system\ehhhhhhhhhhhhh-main\bin\Debug\WindowsFormsApp1.exe
+E:\Gym system\ehhhhhhhhhhhhh-main\bin\Debug\WindowsFormsApp1.pdb
+E:\Gym system\ehhhhhhhhhhhhh-main\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+E:\Gym system\ehhhhhhhhhhhhh-main\obj\Debug\WindowsFormsApp1.AddForm.resources
+E:\Gym system\ehhhhhhhhhhhhh-main\obj\Debug\WindowsFormsApp1.Changepass.resources
+E:\Gym system\ehhhhhhhhhhhhh-main\obj\Debug\WindowsFormsApp1.Coaches.resources
+E:\Gym system\ehhhhhhhhhhhhh-main\obj\Debug\WindowsFormsApp1.Details.resources
+E:\Gym system\ehhhhhhhhhhhhh-main\obj\Debug\WindowsFormsApp1.DashForm.resources
+E:\Gym system\ehhhhhhhhhhhhh-main\obj\Debug\WindowsFormsApp1.Login.resources
+E:\Gym system\ehhhhhhhhhhhhh-main\obj\Debug\WindowsFormsApp1.OurTeam.resources
+E:\Gym system\ehhhhhhhhhhhhh-main\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+E:\Gym system\ehhhhhhhhhhhhh-main\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+E:\Gym system\ehhhhhhhhhhhhh-main\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+E:\Gym system\ehhhhhhhhhhhhh-main\obj\Debug\WindowsFormsApp1.exe
+E:\Gym system\ehhhhhhhhhhhhh-main\obj\Debug\WindowsFormsApp1.pdb

@@ -1,0 +1,3 @@
+po,45,01020,Male,Yearly,105,90,189,yu,Private,4/30/2027,Active
+loo,45,010,Female,Yearly,150,89,180,l[,Public,4/30/2027,Active
+po,45,0378,Female,Yearly,45,45,45,oi,Public,4/30/2027,Active
